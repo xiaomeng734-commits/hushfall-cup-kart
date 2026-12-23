@@ -1,0 +1,6 @@
+[
+  { "name": "1-boost-drops-the-mountain.jpg", "query": "?shot=time&course=0&save=1&seed=10003&slot=5&pace=0.97&t=93.1" },
+  { "name": "2-grid-start.jpg", "query": "?shot=grid&left=1.2" },
+  { "name": "3-snow-bridge-shortcut.jpg", "query": "?shot=time&course=1&seed=10&slot=4&t=82.75" },
+  { "name": "4-finish-first.jpg", "query": "?shot=report&seed=220&slot=6" }
+]
